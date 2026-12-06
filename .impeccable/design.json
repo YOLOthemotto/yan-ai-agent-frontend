@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T17:40:39.693+08:00",
+  "title": "Design System: Yan AI Learning Coach",
+  "extensions": {
+    "colorMeta": {
+      "deep-ink-rail": {
+        "role": "neutral",
+        "displayName": "Deep Ink Rail",
+        "canonical": "#142238",
+        "tonalRamp": ["oklch(15% 0.04 235)", "oklch(25% 0.04 235)", "oklch(35% 0.04 235)", "oklch(45% 0.04 235)", "oklch(55% 0.04 235)", "oklch(68% 0.04 235)", "oklch(82% 0.03 235)", "oklch(96% 0.015 235)"]
+      },
+      "rail-text": {
+        "role": "neutral",
+        "displayName": "Rail Text",
+        "canonical": "#d9e2ee",
+        "tonalRamp": ["oklch(17% 0.018 235)", "oklch(29% 0.018 235)", "oklch(41% 0.018 235)", "oklch(53% 0.018 235)", "oklch(65% 0.018 235)", "oklch(77% 0.016 235)", "oklch(88% 0.012 235)", "oklch(96% 0.006 235)"]
+      },
+      "cool-lab-paper": {
+        "role": "neutral",
+        "displayName": "Cool Lab Paper",
+        "canonical": "#f0f3f1",
+        "tonalRamp": ["oklch(16% 0.008 150)", "oklch(28% 0.008 150)", "oklch(41% 0.008 150)", "oklch(54% 0.008 150)", "oklch(67% 0.008 150)", "oklch(80% 0.008 150)", "oklch(90% 0.008 150)", "oklch(97% 0.005 150)"]
+      },
+      "notebook-ink": {
+        "role": "primary",
+        "displayName": "Notebook Ink",
+        "canonical": "#162235",
+        "tonalRamp": ["oklch(14% 0.045 240)", "oklch(25% 0.045 240)", "oklch(36% 0.045 240)", "oklch(47% 0.045 240)", "oklch(58% 0.045 240)", "oklch(70% 0.04 240)", "oklch(83% 0.025 240)", "oklch(96% 0.01 240)"]
+      },
+      "technical-muted": {
+        "role": "neutral",
+        "displayName": "Technical Muted",
+        "canonical": "#596878",
+        "tonalRamp": ["oklch(16% 0.025 230)", "oklch(27% 0.03 230)", "oklch(38% 0.03 230)", "oklch(49% 0.03 230)", "oklch(61% 0.03 230)", "oklch(72% 0.025 230)", "oklch(84% 0.018 230)", "oklch(95% 0.01 230)"]
+      },
+      "cobalt-panel": {
+        "role": "primary",
+        "displayName": "Cobalt Panel",
+        "canonical": "#2557cf",
+        "tonalRamp": ["oklch(16% 0.14 260)", "oklch(26% 0.17 260)", "oklch(37% 0.19 260)", "oklch(48% 0.2 260)", "oklch(58% 0.2 260)", "oklch(68% 0.17 260)", "oklch(79% 0.12 260)", "oklch(92% 0.05 260)"]
+      },
+      "signal-green": {
+        "role": "secondary",
+        "displayName": "Signal Green",
+        "canonical": "#b8e34c",
+        "tonalRamp": ["oklch(16% 0.1 112)", "oklch(27% 0.13 112)", "oklch(39% 0.16 112)", "oklch(51% 0.18 112)", "oklch(63% 0.19 112)", "oklch(75% 0.17 112)", "oklch(86% 0.12 112)", "oklch(95% 0.06 112)"]
+      },
+      "status-green": {
+        "role": "secondary",
+        "displayName": "Status Green",
+        "canonical": "#7cdda7",
+        "tonalRamp": ["oklch(16% 0.07 155)", "oklch(28% 0.09 155)", "oklch(40% 0.11 155)", "oklch(52% 0.13 155)", "oklch(64% 0.15 155)", "oklch(76% 0.12 155)", "oklch(87% 0.08 155)", "oklch(95% 0.04 155)"]
+      },
+      "failure-ink": {
+        "role": "semantic",
+        "displayName": "Failure Ink",
+        "canonical": "#913f36",
+        "tonalRamp": ["oklch(15% 0.08 30)", "oklch(26% 0.1 30)", "oklch(37% 0.12 30)", "oklch(48% 0.14 30)", "oklch(59% 0.12 30)", "oklch(71% 0.09 30)", "oklch(84% 0.05 30)", "oklch(95% 0.02 30)"]
+      },
+      "rule-line": {
+        "role": "neutral",
+        "displayName": "Rule Line",
+        "canonical": "#ccd3d9",
+        "tonalRamp": ["oklch(16% 0.012 225)", "oklch(28% 0.012 225)", "oklch(40% 0.012 225)", "oklch(52% 0.012 225)", "oklch(64% 0.012 225)", "oklch(76% 0.012 225)", "oklch(87% 0.01 225)", "oklch(96% 0.005 225)"]
+      },
+      "strong-rule": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "#9eabb8",
+        "tonalRamp": ["oklch(16% 0.022 230)", "oklch(28% 0.025 230)", "oklch(40% 0.028 230)", "oklch(52% 0.03 230)", "oklch(64% 0.03 230)", "oklch(76% 0.025 230)", "oklch(87% 0.015 230)", "oklch(96% 0.007 230)"]
+      },
+      "grid-line": {
+        "role": "neutral",
+        "displayName": "Plotting Grid",
+        "canonical": "rgba(72, 99, 132, 0.075)",
+        "tonalRamp": ["oklch(18% 0.04 235 / 0.075)", "oklch(29% 0.04 235 / 0.075)", "oklch(40% 0.04 235 / 0.075)", "oklch(51% 0.04 235 / 0.075)", "oklch(62% 0.04 235 / 0.075)", "oklch(73% 0.035 235 / 0.075)", "oklch(85% 0.02 235 / 0.075)", "oklch(96% 0.008 235 / 0.075)"]
+      },
+      "focus-blue": {
+        "role": "primary",
+        "displayName": "Focus Blue",
+        "canonical": "#1d58dc",
+        "tonalRamp": ["oklch(16% 0.14 260)", "oklch(27% 0.18 260)", "oklch(38% 0.2 260)", "oklch(49% 0.22 260)", "oklch(60% 0.2 260)", "oklch(71% 0.16 260)", "oklch(83% 0.1 260)", "oklch(94% 0.04 260)"]
+      },
+      "focus-halo": {
+        "role": "primary",
+        "displayName": "Focus Halo",
+        "canonical": "rgba(37, 87, 207, 0.18)",
+        "tonalRamp": ["oklch(18% 0.14 260 / 0.18)", "oklch(30% 0.17 260 / 0.18)", "oklch(42% 0.19 260 / 0.18)", "oklch(54% 0.2 260 / 0.18)", "oklch(66% 0.17 260 / 0.18)", "oklch(77% 0.13 260 / 0.18)", "oklch(88% 0.08 260 / 0.18)", "oklch(96% 0.03 260 / 0.18)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Notebook Display",
+        "purpose": "The central first-question heading in the empty notebook."
+      },
+      "headline": {
+        "displayName": "Rail Headline",
+        "purpose": "The narrow, deep-ink rail thesis."
+      },
+      "title": {
+        "displayName": "Notebook Title",
+        "purpose": "Compact interface identity for the current note and major controls."
+      },
+      "body": {
+        "displayName": "Learning Text",
+        "purpose": "Questions, coach explanations, prompts, and readable error copy."
+      },
+      "label": {
+        "displayName": "Evidence Label",
+        "purpose": "Phases, request IDs, message indices, keyboard hints, and compact controls."
+      }
+    },
+    "shadows": [
+      {
+        "name": "registration-hard",
+        "value": "4px 4px 0 rgba(0, 0, 0, 0.25)",
+        "purpose": "Printed offset under the rail brand mark."
+      },
+      {
+        "name": "registration-signal",
+        "value": "6px 6px 0 #b8e34c",
+        "purpose": "Signal-green registration offset under learner questions."
+      },
+      {
+        "name": "prompt-lift",
+        "value": "0 5px 14px rgba(36, 49, 67, 0.05)",
+        "purpose": "Low resting lift for starter prompt cards."
+      },
+      {
+        "name": "paper-lift",
+        "value": "0 8px 20px rgba(35, 49, 68, 0.055)",
+        "purpose": "Quiet separation for coach notes."
+      },
+      {
+        "name": "composer-lift",
+        "value": "0 10px 30px rgba(35, 49, 68, 0.1)",
+        "purpose": "Keeps the permanent composer readable above the plotting grid."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgba(37, 87, 207, 0.18)",
+        "purpose": "Visible focus around the composer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-response",
+        "value": "160ms ease",
+        "purpose": "Default response for control color, inset, lift, and border changes."
+      },
+      {
+        "name": "note-entry",
+        "value": "320ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Short reveal for newly appended notebook entries."
+      },
+      {
+        "name": "notebook-scan",
+        "value": "1.35s linear infinite",
+        "purpose": "Scanning lines for the provisional thinking note; suppressed for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-notebook",
+        "value": "820px",
+        "purpose": "Convert the index rail into a compact strip and stack prompt cards."
+      },
+      {
+        "name": "narrow-notebook",
+        "value": "520px",
+        "purpose": "Prioritize the composer, send action, and error recovery on phones."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Send Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Explicit, keyboard-friendly submit action for the permanent composer.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">发送问题 <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m7 17 10-10M8 7h9v9\" /></svg></button>",
+      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 2.4rem; padding: .55rem .8rem .55rem 1rem; color: #fff; background: #162235; border: 1px solid #162235; border-radius: 2px; cursor: pointer; font: 700 .75rem/1.5 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; transition: background 160ms ease, transform 160ms ease; } .ds-button-primary svg { width: 1rem; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; } .ds-button-primary:hover:not(:disabled) { background: #2557cf; transform: translateY(-1px); } .ds-button-primary:focus-visible { outline: 3px solid #1d58dc; outline-offset: 2px; } .ds-button-primary:disabled { opacity: .52; cursor: not-allowed; }"
+    },
+    {
+      "name": "Secondary Reset Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ruled, explicit new-record action in the workspace header.",
+      "html": "<button class=\"ds-button-secondary\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h9a6 6 0 1 1-5.7 8M7 4 4 7l3 3\" /></svg>新建记录</button>",
+      "css": ".ds-button-secondary { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .7rem; color: #162235; background: transparent; border: 1px solid #9eabb8; border-radius: 2px; cursor: pointer; font: 650 .76rem/1.5 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; transition: background 160ms ease, color 160ms ease; } .ds-button-secondary svg { width: 1rem; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; } .ds-button-secondary:hover:not(:disabled) { color: #fff; background: #162235; } .ds-button-secondary:focus-visible { outline: 3px solid #1d58dc; outline-offset: 2px; } .ds-button-secondary:disabled { opacity: .52; cursor: not-allowed; }"
+    },
+    {
+      "name": "Prompt Index Link",
+      "kind": "nav",
+      "refersTo": "prompt-link",
+      "description": "Full-width rail navigation row that inserts a suggested question.",
+      "html": "<button class=\"ds-prompt-link\" type=\"button\"><span>拆解概念</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m7 17 10-10M8 7h9v9\" /></svg></button>",
+      "css": ".ds-prompt-link { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 2.5rem; padding: .65rem 0; color: #dbe3ee; background: transparent; border: 0; border-bottom: 1px solid rgba(169,184,207,.16); cursor: pointer; text-align: left; font: 400 .9rem/1.5 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; transition: color 160ms ease, padding 160ms ease; } .ds-prompt-link svg { width: 1rem; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; } .ds-prompt-link:hover { padding-inline: .35rem; color: #b8e34c; } .ds-prompt-link:focus-visible { outline: 3px solid #1d58dc; outline-offset: 2px; }"
+    },
+    {
+      "name": "Starter Prompt Card",
+      "kind": "card",
+      "refersTo": "prompt-card",
+      "description": "Paper prompt card showing both category and the complete insertable question.",
+      "html": "<button class=\"ds-prompt-card\" type=\"button\"><span>比较方法</span><small>比较 Spring AI 和 LangChain 的定位，各自适合什么场景？</small><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m7 17 10-10M8 7h9v9\" /></svg></button>",
+      "css": ".ds-prompt-card { position: relative; display: grid; min-height: 7.7rem; padding: 1rem 1rem 1.05rem; align-content: start; gap: .7rem; color: #162235; background: rgba(255,255,255,.72); border: 1px solid #ccd3d9; border-radius: 2px; cursor: pointer; box-shadow: 0 5px 14px rgba(36,49,67,.05); text-align: left; transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease; } .ds-prompt-card span { color: #2557cf; font: 700 .66rem/1.5 'SFMono-Regular','Cascadia Code',monospace; letter-spacing: .05em; } .ds-prompt-card small { max-width: 21ch; color: #596878; font: 400 .78rem/1.55 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; } .ds-prompt-card svg { position: absolute; right: .9rem; bottom: .85rem; width: 1.05rem; fill: none; stroke: #2557cf; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; } .ds-prompt-card:hover { border-color: #2557cf; box-shadow: 0 8px 20px rgba(36,49,67,.1); transform: translateY(-2px); } .ds-prompt-card:focus-visible { outline: 3px solid #1d58dc; outline-offset: 2px; }"
+    },
+    {
+      "name": "Learner Question Note",
+      "kind": "card",
+      "refersTo": "message-user",
+      "description": "Right-aligned cobalt question with a signal-green registration offset.",
+      "html": "<article class=\"ds-message-user\"><div class=\"ds-message-meta\"><span>我的问题</span><span>01</span></div><div class=\"ds-message-content\">请用一个生活例子解释向量数据库。</div></article>",
+      "css": ".ds-message-user { width: min(34rem,84%); margin-left: auto; padding: 1rem 1.25rem 1.2rem; color: #f9fbff; background: #2557cf; box-shadow: 6px 6px 0 #b8e34c; } .ds-message-meta { display: flex; justify-content: space-between; margin-bottom: .75rem; color: #c8dcff; font: 400 .64rem/1.5 'SFMono-Regular','Cascadia Code',monospace; letter-spacing: .06em; } .ds-message-content { white-space: pre-wrap; overflow-wrap: anywhere; font: 400 .93rem/1.75 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; }"
+    },
+    {
+      "name": "Coach Response Note",
+      "kind": "card",
+      "refersTo": "message-assistant",
+      "description": "Wide paper note with a cobalt plot-rule and traceable request identifier.",
+      "html": "<article class=\"ds-message-assistant\"><div class=\"ds-message-meta\"><span>教练解释</span><span>02</span></div><div class=\"ds-message-content\">向量数据库把相似度变成可检索的距离。</div><div class=\"ds-request-id\">请求 req_notebook</div></article>",
+      "css": ".ds-message-assistant { position: relative; max-width: 46rem; padding: 1rem 1.25rem 1.2rem; color: #162235; border-block: 1px solid #9eabb8; background: rgba(255,255,255,.74); box-shadow: 0 8px 20px rgba(35,49,68,.055); } .ds-message-assistant::before { position: absolute; top: -1px; left: 0; width: 4rem; height: 1px; content: ''; background: #2557cf; } .ds-message-meta { display: flex; justify-content: space-between; margin-bottom: .75rem; color: #596878; font: 400 .64rem/1.5 'SFMono-Regular','Cascadia Code',monospace; letter-spacing: .06em; } .ds-message-content { white-space: pre-wrap; overflow-wrap: anywhere; font: 400 .93rem/1.75 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; } .ds-request-id { margin-top: 1rem; color: #596878; font: 400 .59rem/1.5 'SFMono-Regular','Cascadia Code',monospace; letter-spacing: .02em; }"
+    },
+    {
+      "name": "Notebook Composer",
+      "kind": "input",
+      "refersTo": "input-composer",
+      "description": "Labeled permanent textarea with an explicit keyboard hint and focus halo.",
+      "html": "<div class=\"ds-composer\"><label for=\"ds-question\">输入你的问题</label><textarea id=\"ds-question\" rows=\"2\" placeholder=\"例如：用一个生活例子解释向量数据库……\"></textarea><div class=\"ds-composer-toolbar\"><span><kbd>Enter</kbd> 发送 · <kbd>Shift</kbd> + <kbd>Enter</kbd> 换行</span><button type=\"button\">发送问题</button></div></div>",
+      "css": ".ds-composer { width: min(48rem,100%); padding: .8rem .9rem .75rem; color: #162235; background: #fff; border: 1px solid #9eabb8; border-radius: 3px; box-shadow: 0 10px 30px rgba(35,49,68,.1); } .ds-composer:focus-within { border-color: #2557cf; box-shadow: 0 0 0 3px rgba(37,87,207,.18), 0 10px 30px rgba(35,49,68,.1); } .ds-composer label { display: block; margin-bottom: .35rem; color: #596878; font: 600 .62rem/1.5 'SFMono-Regular','Cascadia Code',monospace; letter-spacing: .06em; } .ds-composer textarea { display: block; width: 100%; min-height: 2.25rem; padding: 0; resize: none; color: #162235; background: transparent; border: 0; outline: 0; font: 400 .95rem/1.65 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; } .ds-composer textarea::placeholder { color: #5f6c7d; } .ds-composer-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: .55rem; padding-top: .65rem; border-top: 1px solid #ccd3d9; } .ds-composer-toolbar span { color: #596878; font: 400 .62rem/1.5 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; } .ds-composer kbd { padding: .1rem .3rem; color: #162235; background: #eef1f5; border: 1px solid #cbd2db; border-bottom-width: 2px; border-radius: 2px; font-family: 'SFMono-Regular','Cascadia Code',monospace; font-size: .58rem; } .ds-composer button { padding: .55rem 1rem; color: #fff; background: #162235; border: 1px solid #162235; border-radius: 2px; cursor: pointer; font-weight: 700; } .ds-composer button:hover { background: #2557cf; } .ds-composer textarea:focus-visible, .ds-composer button:focus-visible { outline: 3px solid #1d58dc; outline-offset: 2px; }"
+    },
+    {
+      "name": "Thinking Note",
+      "kind": "card",
+      "refersTo": "message-thinking",
+      "description": "Dashed provisional note that visualizes an in-flight response.",
+      "html": "<article class=\"ds-thinking-note\" aria-label=\"正在生成回复\"><div><span>教练正在组织解释</span><span>处理中</span></div><i></i><i></i><i></i></article>",
+      "css": ".ds-thinking-note { display: grid; width: min(25rem,76%); gap: .55rem; padding: 1rem 1.25rem 1.2rem; border: 1px dashed #9eabb8; background: rgba(255,255,255,.5); } .ds-thinking-note div { display: flex; justify-content: space-between; margin-bottom: .2rem; color: #596878; font: 400 .64rem/1.5 'SFMono-Regular','Cascadia Code',monospace; letter-spacing: .06em; } .ds-thinking-note div span:last-child { color: #2557cf; } .ds-thinking-note i { height: .45rem; background: linear-gradient(90deg,rgba(39,82,181,.08),rgba(39,82,181,.26) 48%,rgba(39,82,181,.08)); background-size: 200% 100%; animation: ds-scan 1.35s linear infinite; } .ds-thinking-note i:nth-of-type(2) { width: 88%; } .ds-thinking-note i:nth-of-type(3) { width: 64%; } @keyframes ds-scan { to { background-position: -200% 0; } } @media (prefers-reduced-motion: reduce) { .ds-thinking-note i { animation-duration: .01ms; animation-iteration-count: 1; } }"
+    },
+    {
+      "name": "Error Recovery Strip",
+      "kind": "custom",
+      "refersTo": "error-strip",
+      "description": "Written alert with separate edit and retry recovery actions.",
+      "html": "<div class=\"ds-error-strip\" role=\"alert\"><div><strong>这次请求没有完成</strong><span>模型服务暂时无法完成回答，请稍后重试。</span></div><div class=\"ds-error-actions\"><button type=\"button\">返回编辑</button><button class=\"ds-error-retry\" type=\"button\">重试请求</button></div></div>",
+      "css": ".ds-error-strip { display: flex; width: min(48rem,100%); align-items: center; justify-content: space-between; gap: 1rem; padding: .65rem .75rem; color: #70271f; background: #fff0eb; border: 1px solid #dda89e; border-radius: 2px; } .ds-error-strip > div:first-child { display: grid; gap: .1rem; } .ds-error-strip strong { font: 700 .72rem/1.5 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; } .ds-error-strip span { font: 400 .7rem/1.45 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; } .ds-error-actions { display: flex; flex-shrink: 0; gap: .4rem; } .ds-error-actions button { padding: .38rem .55rem; color: #70271f; background: transparent; border: 1px solid #c98f85; border-radius: 2px; cursor: pointer; font: 650 .66rem/1.5 'Aptos','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif; } .ds-error-actions .ds-error-retry { color: #fff; background: #8b362b; border-color: #8b362b; } .ds-error-actions button:focus-visible { outline: 3px solid #1d58dc; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Engineer Lab Notebook",
+    "overview": "This is a working technical notebook, not a stack of generic chat cards. A deep index rail holds session identity, suggested questions, and trace-like metadata while a cool, visibly gridded sheet provides the place to ask, read, and continue learning. Cobalt marks the learner's active question; a restrained paper treatment keeps coach explanations readable and traceable. Signal green appears as a registration mark—an offset, almost printed-accent edge—rather than as a decorative ambient glow.\n\nThe shipped interface is deliberately focused: an empty notebook, a permanent composer, one request state, recoverable errors, and a request identifier for successful answers. The visual system supports learning and inspection over chatbot spectacle. The literal graph-paper grid is an intentional part of this approved technical-notebook world, not an accidental checkerboard or a pattern to be removed. The Impeccable grid detector advisory is therefore an expected and domain-appropriate exception.",
+    "keyCharacteristics": [
+      "Cool lab paper, exposed registration grid, and precise one-pixel rules.",
+      "Deep-ink indexing rail with compact monospaced metadata.",
+      "Cobalt learner questions, paper-toned coach notes, and signal-green registration offsets.",
+      "Square, engineered geometry with restrained tonal lift rather than soft cards.",
+      "Clear empty, thinking, sent, failed, retry, and reset states.",
+      "Chinese-first labels with mixed Chinese and English technical metadata."
+    ],
+    "rules": [
+      {
+        "name": "The Registration Accent Rule",
+        "body": "Signal green should read as a technical alignment mark or offset edge, never as a broad wash, primary action fill, or decorative confetti.",
+        "section": "colors"
+      },
+      {
+        "name": "The Evidence Type Rule",
+        "body": "Numbers, request IDs, phases, endpoint paths, keyboard shortcuts, and message indices use mono; explanations use the human-readable sans stack.",
+        "section": "typography"
+      },
+      {
+        "name": "The Working Sheet Rule",
+        "body": "The conversation is content on a notebook page, not a floating panel ecosystem. Keep the grid, rule lines, and permanent composer visible while allowing only the conversation region to scroll.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Depth responds to role or interaction. Do not add ambient shadows to the rail, grid, text blocks, or every notebook entry.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the literal `32px` graph-paper grid as the approved visual signature; if the Impeccable detector reports it, treat that advisory as intentional rather than disabling or hiding it.",
+      "**Do** distinguish learner, coach, thinking, and failed content through role labels, wording, shape, and placement as well as color.",
+      "**Do** keep the composer and request recovery controls available while the conversation scrolls.",
+      "**Do** use signal green sparingly as a registration offset or session mark.",
+      "**Do** keep interaction response near the action: composer focus, alert copy, explicit disabled states, request IDs, and retry/edit choices.",
+      "**Do** collapse only nonessential rail and helper content at narrow widths; retain conversation, navigation to reset, labeled input, and the send action."
+    ],
+    "donts": [
+      "**Don't** replace the gridded notebook with a blank SaaS dashboard, floating card feed, or generic rounded chat bubbles.",
+      "**Don't** use rounded pills, oversized radii, glass effects, or decorative gradients as the default component language.",
+      "**Don't** turn status information into color-only indicators, hide focus, or remove labels to gain density.",
+      "**Don't** auto-submit starter prompts, allow duplicate submits, or reset an active request.",
+      "**Don't** show product capabilities such as RAG, tools, memory, account UI, or persistent sessions as if they are implemented; they remain contextual narrative only."
+    ]
+  }
+}

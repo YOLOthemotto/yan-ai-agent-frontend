@@ -1,0 +1,60 @@
+:root {
+  --rail: #142238;
+  --rail-text: #d9e2ee;
+  --paper: #f0f3f1;
+  --ink: #162235;
+  --muted: #596878;
+  --blue: #2557cf;
+  --signal: #b8e34c;
+  --success: #7cdda7;
+  --error-dark: #913f36;
+  --line: #ccd3d9;
+  --line-strong: #9eabb8;
+  --grid-line: rgba(72, 99, 132, 0.075);
+  --focus: #1d58dc;
+  --focus-ring: rgba(37, 87, 207, 0.18);
+  --sans:
+    'Aptos', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  --mono:
+    'SFMono-Regular', 'Cascadia Code', 'Liberation Mono', Consolas,
+    monospace;
+
+  min-width: 320px;
+  font: 16px/1.5 var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--rail);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: #fff;
+  background: var(--blue);
+}
